@@ -6,7 +6,7 @@
    - filter_prune(model, filter_mask)
    - cal_sparsity(model)
 ### dpf (dynamic pruning with feedback)
-- __init__.py
+- \_\_init\_\_.py
 - mnn.py
    - Masker(torch.autograd.Function)
       - forward(ctx, x, mask)
@@ -15,21 +15,21 @@
       - __init__(self, in_channels, out_channels, kernel_size, stride=1, padding=0, dilation=1, groups=1, bias=True, padding_mode='zeros')
       - forward(self, input)
 ### models (default ResNet)
-- __init__.py
+- \_\_init\_\_.py
 - resnet_mask.py
    - BasicBlock(nn.Module)
-      - __init__(self, inplanes, planes, stride=1, downsample=None, groups=1, base_width=64, dilation=1, norm_layer=None)
+      - \_\_init\_\_(self, inplanes, planes, stride=1, downsample=None, groups=1, base_width=64, dilation=1, norm_layer=None)
       - forward(self, x)
    - Bottleneck(nn.Module)
-      - __init__(self, inplanes, planes, stride=1, downsample=None, groups=1, base_width=64, dilation=1, norm_layer=None)
+      - \_\_init\_\_(self, inplanes, planes, stride=1, downsample=None, groups=1, base_width=64, dilation=1, norm_layer=None)
       - forward(self, x)
 - ResNet(nn.Module)
-   - __init__(self, block, layers, num_classes=1000, zero_init_residual=False, groups=1, width_per_group=64, replace_stride_with_dilation=None, norm_layer=None)
+   - \_\_init\_\_(self, block, layers, num_classes=1000, zero_init_residual=False, groups=1, width_per_group=64, replace_stride_with_dilation=None, norm_layer=None)
    - _make_layer(self, block, planes, blocks, stride=1, dilate=False)
    - _forward_impl(self, x)
    - forward(self, x) : _forward_impl(x) 실행
 - ResNet_CIFAR(nn.Module)
-   - __init__(self, block, layers, num_classes=10, zero_init_residual=False, groups=1, width_per_group=64, replace_stride_with_dilation=None, norm_layer=None)
+   - \_\_init\_\_(self, block, layers, num_classes=10, zero_init_residual=False, groups=1, width_per_group=64, replace_stride_with_dilation=None, norm_layer=None)
    - _make_layer(self, block, planes, blocks, stride=1, dilate=False)
    - _forward_impl(self, x)
    - forward(self, x) : _forward_impl(x) 실행
